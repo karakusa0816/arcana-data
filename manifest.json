@@ -1,10 +1,15 @@
 {
-  "data_version": 1,
+  "data_version": 4,
   "files": [
     {
+      "name": "news.json",
+      "sha256": "a373945d5aa8ea12a2bae45e12d01aac9bdf8e11534148a0e5094d3b6ee1cf86",
+      "size": 2802
+    },
+    {
       "name": "story.json",
-      "sha256": "39742c2b0799a2740d666c306cecfc11cb3b4fba4639158675ca558b9a97ee9b",
-      "size": 1621
+      "sha256": "04a96bb4255209d8853d4f613d94635a4563525041310d32b688bc2eddadb9a4",
+      "size": 370751
     }
   ]
 }
