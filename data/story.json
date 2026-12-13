@@ -1,5 +1,5 @@
 {
- "_comment": "メインストーリーのデータ。形式：chapters[] の各章が id／title／summary／lines を持ち、lines[] の各行は speaker（話者名。ナレーションは空文字）と text（本文）。章は配列の並び順に解放される（前の章を読了すると次が開く）。章には任意キー bg（再生画面の背景キー。無指定・未知の値は london）を付けられる。行の任意キー：stage（舞台指定）／bg（行単位の背景切替）／fx・fx_arg（行単位の演出）／label・jump・choice（分岐制御。choice の各選択肢は text／goto、ルート選択では char（選択キャラID）を持つ）。序章 第1話「運命の方舟」は tools/build_ep1_story.py が、序章 第2話「巡り合う者たち」は tools/build_ep2_story.py が各脚本から生成する（手で書き換えないこと）。第1章は仮テキスト。",
+ "_comment": "メインストーリーのデータ。形式：chapters[] の各章が id／title／summary／lines を持ち、lines[] の各行は speaker（話者名。ナレーションは空文字）と text（本文）。章は配列の並び順に解放される（前の章を読了すると次が開く）。章には任意キー bg（再生画面の背景キー。無指定・未知の値は london）を付けられる。行の任意キー：stage（舞台指定）／bg（行単位の背景切替）／fx・fx_arg（行単位の演出）／cg・cg_arg（行単位のCG表示）／pre（行表示前の待ち・暗転・フェードの列）／label・jump・choice（分岐制御。choice の各選択肢は text／goto、ルート選択では char（選択キャラID）を持つ）。序章 第1話「運命の方舟」は tools/build_ep1_story.py が、序章 第2話「巡り合う者たち」は tools/build_ep2_story.py が各脚本から生成する（手で書き換えないこと）。第1章は仮テキスト。",
  "chapters": [
   {
    "id": "prologue",
@@ -61,7 +61,12 @@
     },
     {
      "speaker": "",
-     "text": "明日も今日と同じように訪れると、\n誰もが疑うことなく信じている。"
+     "text": "明日も今日と同じように訪れると、\n誰もが疑うことなく信じている。",
+     "pre": [
+      {
+       "wait": 1.5
+      }
+     ]
     },
     {
      "speaker": "",
@@ -69,7 +74,12 @@
     },
     {
      "speaker": "",
-     "text": "これは、そんな数ある選択の中で、\nたった一枚のカードを手に取った\n或る人間の物語である。"
+     "text": "これは、そんな数ある選択の中で、\nたった一枚のカードを手に取った\n或る人間の物語である。",
+     "pre": [
+      {
+       "wait": 1.5
+      }
+     ]
     },
     {
      "label": "SCENE_02"
@@ -77,7 +87,15 @@
     {
      "speaker": "",
      "text": "カーテンの隙間から差し込む陽の光が、\n部屋の一角をぼんやりと照らしている。",
-     "bg": "story_room"
+     "bg": "story_room",
+     "pre": [
+      {
+       "out": "black"
+      },
+      {
+       "in": "black"
+      }
+     ]
     },
     {
      "speaker": "",
@@ -218,7 +236,9 @@
     },
     {
      "speaker": "",
-     "text": "薄暗い空間の中央に置かれた、\nひとつの指揮台。"
+     "text": "薄暗い空間の中央に置かれた、\nひとつの指揮台。",
+     "cg": "CG_0001",
+     "cg_arg": "XXII THE CONDUCTOR"
     },
     {
      "speaker": "",
@@ -242,7 +262,12 @@
     },
     {
      "speaker": "",
-     "text": "『THE CONDUCTOR』"
+     "text": "『THE CONDUCTOR』",
+     "pre": [
+      {
+       "wait": 1.0
+      }
+     ]
     },
     {
      "speaker": "",
@@ -388,7 +413,12 @@
     },
     {
      "speaker": "",
-     "text": "静かだ。"
+     "text": "静かだ。",
+     "pre": [
+      {
+       "wait": 1.0
+      }
+     ]
     },
     {
      "speaker": "",
@@ -400,7 +430,12 @@
     },
     {
      "speaker": "",
-     "text": "……鐘の音？"
+     "text": "……鐘の音？",
+     "pre": [
+      {
+       "wait": 1.5
+      }
+     ]
     },
     {
      "speaker": "",
@@ -422,7 +457,15 @@
      "text": "頬を撫でる風が冷たい。",
      "bg": "story_thames",
      "fx": "FX_0005",
-     "fx_arg": "ホワイトアウト"
+     "fx_arg": "ホワイトアウト",
+     "pre": [
+      {
+       "wait": 1.0
+      },
+      {
+       "in": "white"
+      }
+     ]
     },
     {
      "speaker": "",
@@ -614,7 +657,21 @@
     {
      "speaker": "",
      "text": "さて、これからどうしたものか。",
-     "bg": "story_thames"
+     "bg": "story_thames",
+     "pre": [
+      {
+       "wait": 1.0
+      },
+      {
+       "out": "black"
+      },
+      {
+       "wait": 3.0
+      },
+      {
+       "in": "black"
+      }
+     ]
     },
     {
      "speaker": "",
@@ -815,7 +872,7 @@
     },
     {
      "speaker": "",
-     "text": "スマートフォンが淡い光を放つ。\n画面に浮かび上がったのは三枚のカード。",
+     "text": "スマートフォンが淡い光を放つ。\n画面に浮かび上がったのはカードたち。",
      "fx": "FX_0007",
      "fx_arg": "金色の発光"
     },
@@ -845,38 +902,20 @@
     },
     {
      "speaker": "？？？",
-     "text": "大丈夫！　この三人なら、\nきっとキミを守ってくれるとも！"
+     "text": "大丈夫！　彼らなら、\nきっとキミを守ってくれるとも！"
     },
     {
      "speaker": "？？？",
-     "text": "さあ、選びたまえ！"
+     "text": "さあ、選びたまえ！",
+     "pre": [
+      {
+       "wait": 0.5
+      }
+     ]
     },
     {
      "speaker": "？？？",
      "text": "キミと共に戦うアルカナを！"
-    },
-    {
-     "choice_id": "SUMMON_P00_001",
-     "route_select": true,
-     "choice": [
-      {
-       "text": "ノモス",
-       "goto": "EP1_END",
-       "char": "ho14"
-      },
-      {
-       "text": "ユリベル",
-       "goto": "EP1_END",
-       "char": "ho15"
-      },
-      {
-       "text": "セバスティアーノ",
-       "goto": "EP1_END",
-       "char": "ho19"
-      }
-     ],
-     "fx": "FX_0007",
-     "fx_arg": "金色の発光・強"
     },
     {
      "label": "EP1_END"
