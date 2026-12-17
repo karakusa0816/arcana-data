@@ -1,5 +1,5 @@
 {
-  "data_version": 7,
+  "data_version": 8,
   "files": [
     {
       "name": "news.json",
@@ -8,8 +8,8 @@
     },
     {
       "name": "story.json",
-      "sha256": "bface4df6dc17e1e1d840c59a65eb913cc0c5412cd5c23fc69636c0586171d97",
-      "size": 396391
+      "sha256": "1d97e19fbe55f463bbec629085d3ce492fdbf37f09165fd0af05b2a72cb8f690",
+      "size": 453257
     }
   ]
 }
