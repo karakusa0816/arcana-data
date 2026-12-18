@@ -682,9 +682,6 @@
          "wait": 1.0
         },
         {
-         "out": "black"
-        },
-        {
          "wait": 3.0
         },
         {
@@ -15820,9 +15817,6 @@
          "wait": 1.0
         },
         {
-         "out": "black"
-        },
-        {
          "in": "black"
         }
        ]
@@ -16376,12 +16370,7 @@
       {
        "speaker": "",
        "text": "案内された部屋には、\n寝台と机、小さな書棚が備えられていた。",
-       "bg": "story_garnet_guestroom_evening",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_guestroom_evening"
       },
       {
        "speaker": "",
@@ -16893,7 +16882,7 @@
       {
        "speaker": "",
        "text": "暫し、その天井を眺めていた。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -17048,7 +17037,7 @@
       {
        "speaker": "",
        "text": "昨日とは打って変わって、\n空には雲ひとつない。",
-       "bg": "story_london_window_evening"
+       "bg": "story_london_window_morning"
       },
       {
        "speaker": "",
@@ -17424,12 +17413,7 @@
       {
        "speaker": "",
        "text": "案内されたのは、広々とした部屋だった。",
-       "bg": "fortress",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_training_room"
       },
       {
        "speaker": "",
@@ -17815,12 +17799,7 @@
       {
        "speaker": "",
        "text": "一枚、また一枚と。",
-       "bg": "black",
-       "pre": [
-        {
-         "out": "white"
-        }
-       ]
+       "bg": "black"
       },
       {
        "speaker": "",
@@ -17855,7 +17834,7 @@
       {
        "speaker": "",
        "text": "恐る恐る、瞼を開く。",
-       "bg": "fortress",
+       "bg": "story_garnet_training_room",
        "pre": [
         {
          "out": "white"
@@ -18263,7 +18242,7 @@
        "stage": [
         ""
        ],
-       "bg": "fortress"
+       "bg": "story_garnet_training_room"
       },
       {
        "speaker": "",
@@ -18533,7 +18512,7 @@
       {
        "speaker": "",
        "text": "結局、今日のところは\n部屋で休むこととなった。",
-       "bg": "story_garnet_guestroom_evening",
+       "bg": "story_garnet_guestroom_day",
        "pre": [
         {
          "wait": 2.0
@@ -18755,7 +18734,7 @@
       {
        "speaker": "",
        "text": "――翌朝。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -19246,12 +19225,7 @@
       {
        "speaker": "",
        "text": "外出の支度を済ませ、\n本部の玄関へと向かう。",
-       "bg": "story_garnet_entrance",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_entrance_exterior"
       },
       {
        "speaker": "",
@@ -19343,7 +19317,7 @@
       {
        "speaker": "",
        "text": "本部を出て、駅へと向かう。",
-       "bg": "story_london_street_morning",
+       "bg": "story_london_boulevard_day",
        "pre": [
         {
          "out": "black"
@@ -19436,7 +19410,7 @@
       {
        "speaker": "",
        "text": "案内された駅には、\n黒い蒸気機関車が停まっていた。",
-       "bg": "story_street",
+       "bg": "story_london_station",
        "pre": [
         {
          "out": "black"
@@ -19485,7 +19459,7 @@
       {
        "speaker": "",
        "text": "やがて、列車は走り出した。",
-       "bg": "story_corridor_day",
+       "bg": "story_train_interior",
        "pre": [
         {
          "out": "black"
@@ -19510,7 +19484,7 @@
       {
        "speaker": "",
        "text": "見渡す限りの緑。",
-       "bg": "story_suburb_path_morning"
+       "bg": "story_train_window_countryside"
       },
       {
        "speaker": "",
@@ -19618,7 +19592,7 @@
       {
        "speaker": "",
        "text": "列車を降りると、\nロンドンとは少し違う匂いがした。",
-       "bg": "story_street",
+       "bg": "story_porttown_station",
        "pre": [
         {
          "out": "black"
@@ -19643,12 +19617,12 @@
       {
        "speaker": "",
        "text": "通りの先には、\n青く光る海が見えていた。",
-       "bg": "story_downtown_day"
+       "bg": "story_porttown_main_street"
       },
       {
        "speaker": "",
        "text": "船が幾つも停泊している。",
-       "bg": "story_thames",
+       "bg": "story_porttown_pier",
        "pre": [
         {
          "out": "black"
@@ -19735,7 +19709,7 @@
       {
        "speaker": "",
        "text": "案内されたのは、\n波止場に繋がれた一隻の船だった。",
-       "bg": "story_thames",
+       "bg": "story_porttown_survey_ship",
        "pre": [
         {
          "out": "black"
@@ -19791,7 +19765,7 @@
       {
        "speaker": "",
        "text": "船は、ゆっくりと港を離れていった。",
-       "bg": "story_thames",
+       "bg": "story_survey_ship_deck",
        "pre": [
         {
          "out": "black"
@@ -19856,7 +19830,7 @@
       {
        "speaker": "",
        "text": "水平線の一部が、白く霞んでいた。",
-       "bg": "story_thames"
+       "bg": "story_sea_fog_boundary"
       },
       {
        "speaker": "",
@@ -19897,7 +19871,7 @@
       {
        "speaker": "",
        "text": "一面、白い。",
-       "bg": "story_thames",
+       "bg": "story_sea_fog",
        "pre": [
         {
          "out": "white"
@@ -20004,7 +19978,7 @@
       {
        "speaker": "",
        "text": "視界が開ける。",
-       "bg": "story_clocktower",
+       "bg": "story_porttown_lighthouse",
        "pre": [
         {
          "out": "black"
@@ -20180,7 +20154,7 @@
       {
        "speaker": "",
        "text": "今度は、灯台が後方へと遠ざかる様子を\nしっかりと見届けた。",
-       "bg": "story_thames",
+       "bg": "story_survey_ship_deck",
        "pre": [
         {
          "out": "black"
@@ -20197,7 +20171,7 @@
       {
        "speaker": "",
        "text": "何かが起きるならば。",
-       "bg": "story_thames"
+       "bg": "story_sea_fog"
       },
       {
        "speaker": "",
@@ -20206,7 +20180,7 @@
       {
        "speaker": "",
        "text": "…………。",
-       "bg": "story_clocktower",
+       "bg": "story_porttown_lighthouse",
        "pre": [
         {
          "wait": 2.0
@@ -20277,12 +20251,7 @@
       {
        "speaker": "",
        "text": "結局、港へ戻ることとなった。",
-       "bg": "story_thames",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_porttown_pier"
       },
       {
        "speaker": "",
@@ -20324,7 +20293,7 @@
       {
        "speaker": "",
        "text": "波止場を離れ、港の建物が並ぶ通りへと向かう。",
-       "bg": "story_warehouse_district"
+       "bg": "story_porttown_warehouses"
       },
       {
        "speaker": "",
@@ -20495,7 +20464,7 @@
       {
        "speaker": "",
        "text": "最後のアノマリーが、\n光の粒となって消えていく。",
-       "bg": "story_warehouse_district"
+       "bg": "story_porttown_warehouses"
       },
       {
        "speaker": "ユウ",
@@ -20620,7 +20589,7 @@
       {
        "speaker": "",
        "text": "港町の通りへ戻る頃には、\n日が傾き始めていた。",
-       "bg": "story_downtown_evening",
+       "bg": "story_porttown_main_street_evening",
        "pre": [
         {
          "out": "black"
@@ -20679,7 +20648,7 @@
       {
        "speaker": "",
        "text": "駅へ向かう道の途中に、\n小さなパン屋があった。",
-       "bg": "story_bakery_morning",
+       "bg": "story_porttown_bakery",
        "pre": [
         {
          "out": "black"
@@ -20795,7 +20764,7 @@
       {
        "speaker": "",
        "text": "紙袋を手に、駅へと向かう。",
-       "bg": "story_street",
+       "bg": "story_porttown_station_evening",
        "pre": [
         {
          "out": "black"
@@ -20824,7 +20793,7 @@
       {
        "speaker": "",
        "text": "やがて、列車は走り出した。",
-       "bg": "story_corridor_night",
+       "bg": "story_train_interior_evening",
        "pre": [
         {
          "out": "black"
@@ -20982,7 +20951,7 @@
       {
        "speaker": "",
        "text": "青い海は、もう遠くにあった。",
-       "bg": "story_london_window_evening"
+       "bg": "story_train_window_sunset"
       },
       {
        "speaker": "",
@@ -21015,7 +20984,7 @@
       {
        "speaker": "",
        "text": "――翌朝。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -21193,7 +21162,7 @@
       {
        "speaker": "",
        "text": "食堂へ入ると、\n何やら甘い香りが漂っていた。",
-       "bg": "story_restaurant",
+       "bg": "story_garnet_dining_hall",
        "pre": [
         {
          "out": "black"
@@ -21390,6 +21359,38 @@
        "text": "今度は、もう少し多めに\n作ってみようかな。"
       },
       {
+       "speaker": "オリヴィエ",
+       "text": "砂糖がたくさん使えて\nジャックさん、嬉しそうですわね。"
+      },
+      {
+       "speaker": "ジャック",
+       "text": "そりゃね。嬉しいですよ！"
+      },
+      {
+       "speaker": "",
+       "text": "砂糖？"
+      },
+      {
+       "speaker": "オリヴィエ",
+       "text": "ええ。私たちのいた世界では、\n砂糖は大変貴重なものだったんですよ。"
+      },
+      {
+       "speaker": "ジャック",
+       "text": "そう！\nだから、工夫して料理をしていたんですよ。"
+      },
+      {
+       "speaker": "",
+       "text": "……想像がつかない。"
+      },
+      {
+       "speaker": "オリヴィエ",
+       "text": "ふふ、指揮者さんの世界は恵まれた場所だったのですね。\nとても喜ばしいことです。"
+      },
+      {
+       "speaker": "",
+       "text": "聞く人が聞いたら、嫌味にも聞こえるだろうその言葉。\nでも、その人の言葉には安堵と慈しみにあふれていた。"
+      },
+      {
        "speaker": "",
        "text": "彼らに初めて会った時のことを思い出す。",
        "pre": [
@@ -21425,7 +21426,7 @@
       {
        "speaker": "",
        "text": "食事を終え、廊下を歩いていると、\n開いた扉の向こうから歌声が聞こえてきた。",
-       "bg": "story_agency",
+       "bg": "story_garnet_courtyard_morning",
        "pre": [
         {
          "out": "black"
@@ -21566,9 +21567,6 @@
        "text": "さて。",
        "bg": "story_garnet_corridor",
        "pre": [
-        {
-         "out": "black"
-        },
         {
          "in": "black"
         }
@@ -21879,7 +21877,7 @@
       {
        "speaker": "",
        "text": "広間には、先程までなかった椅子が\n幾つも並べられていた。",
-       "bg": "story_garnet_entrance",
+       "bg": "story_garnet_great_hall",
        "pre": [
         {
          "out": "black"
@@ -22126,9 +22124,6 @@
        "pre": [
         {
          "wait": 0.5
-        },
-        {
-         "out": "black"
         }
        ]
       },
@@ -22330,8 +22325,83 @@
        "text": "あの怪物が倒れなければ、\nこの先へと進んでくるかもしれない。"
       },
       {
+       "speaker": "",
+       "text": "指揮者のカードが光を放つ。"
+      },
+      {
+       "speaker": "",
+       "text": "その周囲に浮かび上がった三枚のカードも、\n呼応するように輝いた。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "……む？",
+       "stage": [
+        "ho7"
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "ゲラが、不意に自らの手元へ\n視線を落とした。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "……あれ。",
+       "stage": [
+        "ho8"
+       ]
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "先程とは、随分と違いますね。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "ヴェルス。\nお前もか？"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ええ。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ついさっきまで、\n応えてくれなかった力が……。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ふふ。\n今は、ちゃんと繋がっているようです。"
+      },
+      {
+       "speaker": "",
+       "text": "二人が何を話しているのか、\n自分にはよく分からなかった。"
+      },
+      {
+       "speaker": "",
+       "text": "ただ、先程までとは違う何かが\n起きているらしい。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "……理由は後で考えるとしよう。",
+       "stage": [
+        "ho7"
+       ]
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "まずは、目の前の敵を。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "そうですね♪",
+       "stage": [
+        "ho8"
+       ]
+      },
+      {
        "speaker": "ユウ",
-       "text": "大丈夫。"
+       "text": "大丈夫。",
+       "stage": [
+        "ユウ"
+       ]
       },
       {
        "speaker": "ユウ",
@@ -22462,7 +22532,7 @@
       {
        "speaker": "",
        "text": "アノマリーの輪郭が崩れ、\nやがて光の粒となって消えていった。",
-       "bg": "story_agency"
+       "bg": "story_garnet_entrance_front"
       },
       {
        "speaker": "ユウ",
@@ -22602,11 +22672,8 @@
       {
        "speaker": "",
        "text": "広間へと戻る。",
-       "bg": "story_garnet_entrance",
+       "bg": "story_garnet_great_hall",
        "pre": [
-        {
-         "out": "black"
-        },
         {
          "in": "black"
         }
@@ -22808,7 +22875,7 @@
       {
        "speaker": "",
        "text": "やがて、各地から\n戦闘の終了を知らせる報告が届いた。",
-       "bg": "story_garnet_corridor",
+       "bg": "story_garnet_corridor_evening",
        "pre": [
         {
          "out": "black"
@@ -22857,8 +22924,438 @@
        "text": "ですが、こうして皆さんが\n戻ってきましたから。"
       },
       {
+       "speaker": "フレイ",
+       "text": "……ジョアンナ。",
+       "stage": [
+        "ho11"
+       ]
+      },
+      {
+       "speaker": "フレイ",
+       "text": "一つ、気に掛かる点がある。"
+      },
+      {
        "speaker": "",
-       "text": "長い一日であった。"
+       "text": "その声は、戦いを終えた者の\n安堵とは些か異なるものだった。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "何でしょうか？",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "フレイ",
+       "text": "現場にて、原初のアルカナの力を\n引き出そうとしたのだがな。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "……応えがなかった。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "……応えがなかった？",
+       "pre": [
+        {
+         "wait": 1.0
+        }
+       ]
+      },
+      {
+       "speaker": "フレイ",
+       "text": "ああ。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "得物を振るうことも、通常のギフトを\n用いることも問題はなかった。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "だが、原初のアルカナの力だけが\nどうにも引き出せなかったのだ。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "今までとは異なる感覚だ。\n身体の不調というわけでもない。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "……それは。",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "今の話、私もよろしいでしょうか。",
+       "stage": [
+        "ho7"
+       ]
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ああ、フレイもでしたか。",
+       "stage": [
+        "ho8"
+       ]
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "僕たちも、先程\n似たようなことがあったんですよ。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "……何？"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "本部から離れた通りで\nアノマリーに対峙した時のことです。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "確かに、いつものようには\n原初のアルカナの力を引き出せませんでした。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "しかし、不思議なことに。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "此処へ戻ってきてからは、\nその感覚がなくなったのです。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ええ。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "きっかけは、指揮者さんが\nあの光る道具を使った時でしたかねぇ。"
+      },
+      {
+       "speaker": "",
+       "text": "……自分が？",
+       "pre": [
+        {
+         "wait": 1.0
+        }
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "思わず声が漏れた。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "えっ？\n{commander}が？",
+       "stage": [
+        "ユウ"
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "揃って、こちらへと\n視線が向けられる。"
+      },
+      {
+       "speaker": "",
+       "text": "昼間の戦いを思い返した。"
+      },
+      {
+       "speaker": "",
+       "text": "端末に浮かび上がった、\n三枚のカード。"
+      },
+      {
+       "speaker": "",
+       "text": "それらが光を放った時、\n確かに、二人は何かを口にしていた。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "フレイ。\nあなたが赴いたのは別の地域でしたね。",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "フレイ",
+       "text": "ああ。\n本部からは随分と離れた場所だ。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "……では。"
+      },
+      {
+       "speaker": "",
+       "text": "ジョアンナが暫し、考え込む。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "{commander}。",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "少しだけ、\nその魔導具を見せて頂けますか？"
+      },
+      {
+       "speaker": "",
+       "text": "……はい。"
+      },
+      {
+       "speaker": "",
+       "text": "言われた通り、画面を開いた。"
+      },
+      {
+       "speaker": "",
+       "text": "画面には、二十二枚のカードが並んでいる。"
+      },
+      {
+       "speaker": "",
+       "text": "自分のカードに触れると、\nその幾つかが淡く輝き始めた。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "……！",
+       "stage": [
+        "ho11"
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "フレイは僅かに眉を上げた。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "……今、確かに感じた。",
+       "stage": [
+        "ho11"
+       ]
+      },
+      {
+       "speaker": "フレイ",
+       "text": "先程の戦場では得られなかった、\nあの感覚だ。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "それだ。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "私たちも、先程の戦闘では\n同じ感覚を覚えた。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "あっ。",
+       "stage": [
+        "ユウ"
+       ]
+      },
+      {
+       "speaker": "ユウ",
+       "text": "もしかして……。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "離れたところにいるアルカナには、\n指揮者の力が届かないのかな？"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "なるほど。",
+       "stage": [
+        "ho8"
+       ]
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "その力が届いている間は、\n僕たちの原初のアルカナも応えてくれる。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "そう考えると、\n先程のことも説明できますね。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "つまり、この世界においては。",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "原初のアルカナの力を発揮する際、\n指揮者との共鳴が必要なのかもしれません。"
+      },
+      {
+       "speaker": "",
+       "text": "原初のアルカナ。",
+       "pre": [
+        {
+         "wait": 1.0
+        }
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "指揮者との、共鳴。"
+      },
+      {
+       "speaker": "",
+       "text": "今まで自分は、彼らの力を\n強くするだけなのだと思っていた。"
+      },
+      {
+       "speaker": "",
+       "text": "……けれど。"
+      },
+      {
+       "speaker": "",
+       "text": "彼らの持つ力の中には、\n自分が傍にいなければ。"
+      },
+      {
+       "speaker": "",
+       "text": "引き出すことすら\nできないものがあるというのか。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "……これは、重要な情報ですね。",
+       "stage": [
+        ""
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "話を聞いていた機関長が、\n静かに口を開いた。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "どれほどの距離まで\n共鳴が届くのか。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "また、条件についても\n今後検証する必要がありそうです。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "ああ。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "とはいえ、通常の戦闘まで\n制限されるというわけではない。"
+      },
+      {
+       "speaker": "フレイ",
+       "text": "現に今日も、\n我々は敵を退けてきたのだ。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "ええ。\nご報告、ありがとうございます。",
+       "stage": [
+        ""
+       ]
+      },
+      {
+       "speaker": "機関長",
+       "text": "{commander}様。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "この件を以て、あなたに\n戦場への同行を強いることはいたしません。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "あなたの安全についても、\n十分に考慮しなければなりませんから。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "そうです。",
+       "stage": [
+        "ho7"
+       ]
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "力を引き出せるからといって、\n貴方を危険に晒してよい道理はありません。"
+      },
+      {
+       "speaker": "ゲラ",
+       "text": "どうか、ご無理はなさらず。"
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "ええ。",
+       "stage": [
+        "ho8"
+       ]
+      },
+      {
+       "speaker": "ヴェルス",
+       "text": "僕たちにも、\nまだ出来ることは沢山ありますからね。"
+      },
+      {
+       "speaker": "",
+       "text": "……ありがとうございます。",
+       "pre": [
+        {
+         "wait": 1.5
+        }
+       ]
+      },
+      {
+       "speaker": "",
+       "text": "そう答えると、\n彼らはそれぞれの持ち場へと戻っていった。"
+      },
+      {
+       "speaker": "",
+       "text": "手の中の端末を、改めて眺める。"
+      },
+      {
+       "speaker": "",
+       "text": "彼らが本来持っている力。"
+      },
+      {
+       "speaker": "",
+       "text": "それを引き出すことができるのは、\n此処では自分なのかもしれない。"
+      },
+      {
+       "speaker": "",
+       "text": "不思議と、手の中にあるものが\n少しだけ重く感じられた。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "……{commander}。",
+       "stage": [
+        "ユウ"
+       ]
+      },
+      {
+       "speaker": "ユウ",
+       "text": "まだ、ちゃんと調べないと\n分かんないこともあるけど。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "ボクたちも一緒に、\n考えていこうね。"
+      },
+      {
+       "speaker": "",
+       "text": "……うん。"
+      },
+      {
+       "speaker": "",
+       "text": "小さく頷いた。"
+      },
+      {
+       "label": "SCENE_10"
+      },
+      {
+       "speaker": "",
+       "text": "長い一日であった。",
+       "bg": "story_garnet_corridor_evening",
+       "pre": [
+        {
+         "out": "black"
+        },
+        {
+         "in": "black"
+        }
+       ]
       },
       {
        "speaker": "",
@@ -22935,6 +23432,10 @@
       },
       {
        "speaker": "",
+       "text": "原初のアルカナと、指揮者の共鳴。"
+      },
+      {
+       "speaker": "",
        "text": "調べるべきこと。"
       },
       {
@@ -22976,6 +23477,14 @@
       {
        "speaker": "",
        "text": "そして、礼を述べてくれた人。"
+      },
+      {
+       "speaker": "",
+       "text": "指揮者が離れている間は、\n本来の力を発揮できなかったという人たち。"
+      },
+      {
+       "speaker": "",
+       "text": "それでも彼らは、\n誰かを守るために戦っていた。"
       },
       {
        "speaker": "",
@@ -23116,7 +23625,7 @@
       {
        "speaker": "",
        "text": "――翌朝。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -23208,7 +23717,7 @@
       {
        "speaker": "",
        "text": "広間には、昨日の名残があった。",
-       "bg": "story_garnet_entrance",
+       "bg": "story_garnet_great_hall",
        "pre": [
         {
          "out": "black"
@@ -23675,12 +24184,7 @@
       {
        "speaker": "機関長",
        "text": "どうぞ。",
-       "bg": "story_garnet_office",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_office"
       },
       {
        "speaker": "",
@@ -23790,6 +24294,26 @@
        "text": "……昨日も戦ったというのに。"
       },
       {
+       "speaker": "",
+       "text": "ふと、昨日聞いた話が頭を過る。"
+      },
+      {
+       "speaker": "",
+       "text": "自分から離れた場所では、\n原初のアルカナの力が引き出せなかった。"
+      },
+      {
+       "speaker": "",
+       "text": "フレイたちは、そう話していた。"
+      },
+      {
+       "speaker": "",
+       "text": "彼らは自分がいなくても戦える。"
+      },
+      {
+       "speaker": "",
+       "text": "だが、自分が傍にいることで、\n彼らの本来の力を引き出すことが\nできるのかもしれない。"
+      },
+      {
        "speaker": "ユウ",
        "text": "{commander}……？",
        "stage": [
@@ -23831,6 +24355,14 @@
       {
        "speaker": "",
        "text": "あの人たちが、また昨日のような\n一日を過ごさずに済むのなら。"
+      },
+      {
+       "speaker": "",
+       "text": "そして今日も戦いに向かう彼らの\n助けになれるのなら。"
+      },
+      {
+       "speaker": "",
+       "text": "……自分にも、何かできるのではないか。"
       },
       {
        "speaker": "",
@@ -24023,6 +24555,30 @@
       },
       {
        "speaker": "フォロス",
+       "text": "昨日の報告についても、\n話は聞いている。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "原初のアルカナの力を\n引き出すには、貴方との共鳴が必要らしいな。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "実際にどれほど離れても\n共鳴できるのかは、まだ分からん。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "今回はこちらも、\nその点を考慮して動くことにしよう。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "だが、共鳴を維持する為に\n貴方が無理をする必要はない。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "通常のギフトが\n使えなくなるわけではないのだからな。"
+      },
+      {
+       "speaker": "フォロス",
        "text": "何か異常があればすぐ伝えろ。\n些細なことでもだ。"
       },
       {
@@ -24164,12 +24720,7 @@
       {
        "speaker": "",
        "text": "指定された場所は、\n既に人の立ち入りが制限されていた。",
-       "bg": "story_downtown_day",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_london_damaged_street"
       },
       {
        "speaker": "",
@@ -24241,15 +24792,87 @@
        "text": "まずは通りを進むぞ。\n状況を確認しながらだ。"
       },
       {
+       "speaker": "",
+       "text": "あの……"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "質問を許可する。\n……なんだ？"
+      },
+      {
+       "speaker": "",
+       "text": "何故、自分はお姫様抱っこをされているのだろう。"
+      },
+      {
+       "speaker": "",
+       "text": "ノモスに抱きかかえられながら、困惑しながら訊ねる。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "お前に何かあってはこちらが困る。\n以上だ。"
+      },
+      {
+       "speaker": "",
+       "text": "ええ……？"
+      },
+      {
+       "speaker": "",
+       "text": "自分で歩けますから、下ろしてもらえますか。"
+      },
+      {
        "speaker": "ノモス",
-       "text": "{commander}様。\nお足元にお気を付けくださいませ。",
+       "text": "おや……。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "却下だ。\n何かあっては遅い。"
+      },
+      {
+       "speaker": "",
+       "text": "でも……みなさんが守ってくださるんですよね……？"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "無論だ。"
+      },
+      {
+       "speaker": "",
+       "text": "なら、降りても……いいですよね？"
+      },
+      {
+       "speaker": "セバスティアーノ",
+       "text": "好きにさせてやろうぜ！\nいざって時は俺たちが出りゃいいだけなんだからさ。"
+      },
+      {
+       "speaker": "セバスティアーノ",
+       "text": "心配なのはわかるけどな！"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "……致し方あるまい。\n分かった。許可する。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "離れるんじゃないぞ。"
+      },
+      {
+       "speaker": "",
+       "text": "……はい。"
+      },
+      {
+       "speaker": "ノモス",
+       "text": "ああ、{commander}様。\nお足元にお気を付けくださいませ。",
        "stage": [
         "ho14"
        ]
       },
       {
        "speaker": "",
-       "text": "ノモスが、道に転がっていた\n板の破片をそっと脇へ退けた。"
+       "text": "地面にそっと下ろされる。"
+      },
+      {
+       "speaker": "",
+       "text": "ノモスが、道に転がっていた\n板の破片を脇へ退けた。"
       },
       {
        "speaker": "",
@@ -24257,7 +24880,7 @@
       },
       {
        "speaker": "ノモス",
-       "text": "いえいえ。"
+       "text": "いえ。"
       },
       {
        "speaker": "ノモス",
@@ -24400,8 +25023,45 @@
        "text": "淡い光が指先を照らす。"
       },
       {
+       "speaker": "フォロス",
+       "text": "……ふむ。",
+       "stage": [
+        "ho16"
+       ]
+      },
+      {
+       "speaker": "フォロス",
+       "text": "原初のアルカナの力が\n引き出せる感覚がある。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "アマト、そちらはどうだ？"
+      },
+      {
+       "speaker": "アマト",
+       "text": "はい。\n僕も、同じです！",
+       "stage": [
+        "ho17"
+       ]
+      },
+      {
+       "speaker": "ユウ",
+       "text": "ちゃんと力が届いてるみたいだね！",
+       "stage": [
+        "ユウ"
+       ]
+      },
+      {
        "speaker": "",
-       "text": "今までと同じだ。"
+       "text": "昨日も、同じように\nカードが光っていた筈だ。"
+      },
+      {
+       "speaker": "",
+       "text": "今までは、その意味を\n深く考えたこともなかった。"
+      },
+      {
+       "speaker": "",
+       "text": "やるべきことは、今までと変わらない。"
       },
       {
        "speaker": "",
@@ -24460,7 +25120,7 @@
       {
        "speaker": "",
        "text": "黒い靄が解けていく。",
-       "bg": "story_downtown_day"
+       "bg": "story_london_damaged_street"
       },
       {
        "speaker": "",
@@ -24639,12 +25299,7 @@
       {
        "speaker": "",
        "text": "アマトが、歪んだ扉の隙間から\n中へと呼び掛ける。",
-       "bg": "story_downtown_day",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_london_damaged_shopfront"
       },
       {
        "speaker": "アマト",
@@ -24917,7 +25572,7 @@
        "stage": [
         "ho19"
        ],
-       "bg": "story_bakery_morning",
+       "bg": "story_london_damaged_shop",
        "pre": [
         {
          "out": "black"
@@ -25031,7 +25686,7 @@
        "stage": [
         "ho16"
        ],
-       "bg": "story_downtown_day"
+       "bg": "story_london_damaged_shopfront"
       },
       {
        "speaker": "フォロス",
@@ -25353,7 +26008,7 @@
       {
        "speaker": "",
        "text": "――光が、消えた。",
-       "bg": "story_downtown_day"
+       "bg": "story_london_damaged_shopfront"
       },
       {
        "speaker": "",
@@ -25570,7 +26225,7 @@
       {
        "speaker": "機関調査員",
        "text": "お戻りですか！",
-       "bg": "story_downtown_day",
+       "bg": "story_london_damaged_entrance",
        "pre": [
         {
          "out": "black"
@@ -25663,12 +26318,7 @@
       {
        "speaker": "",
        "text": "その後、指定された建物の確認は\nアルカナと調査員によって行われた。",
-       "bg": "story_garnet_office",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_office_evening"
       },
       {
        "speaker": "",
@@ -25710,7 +26360,30 @@
       },
       {
        "speaker": "フォロス",
-       "text": "残った区域の確認にも\n協力が必要であれば声を掛けてくれ。"
+       "text": "指揮者との共鳴についても、\n今日の二度の戦闘では問題なく確認できた。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "ただし、どれほど距離が開くと\n力が届かなくなるのかまでは分からない。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "何かあってからでは遅い。\nそちらは安全を確保した上で調べるべきだな。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "承知いたしました。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "今後の検証にも、\nその記録を活用させて頂きましょう。"
+      },
+      {
+       "speaker": "フォロス",
+       "text": "残った区域の確認にも\n協力が必要であれば声を掛けてくれ。",
+       "stage": [
+        "ho16"
+       ]
       },
       {
        "speaker": "機関長",
@@ -25907,7 +26580,7 @@
       {
        "speaker": "",
        "text": "食堂には、夕食の支度が整っていた。",
-       "bg": "story_restaurant"
+       "bg": "story_garnet_dining_evening"
       },
       {
        "speaker": "",
@@ -26386,7 +27059,7 @@
       {
        "speaker": "",
        "text": "――翌朝。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -26419,7 +27092,7 @@
       {
        "speaker": "",
        "text": "見慣れつつある、けれども\n自分の家ではない部屋。",
-       "bg": "story_garnet_guestroom_evening"
+       "bg": "story_garnet_guestroom_morning"
       },
       {
        "speaker": "",
@@ -26526,7 +27199,7 @@
       {
        "speaker": "",
        "text": "食堂を訪れると、\n既に何人かの姿があった。",
-       "bg": "story_restaurant",
+       "bg": "story_garnet_dining_morning",
        "pre": [
         {
          "out": "black"
@@ -26987,7 +27660,7 @@
       {
        "speaker": "",
        "text": "調査員に案内されながら、\nアルカナたちの居室のある一角を通り過ぎる。",
-       "bg": "story_garnet_corridor",
+       "bg": "story_commander_office_front",
        "pre": [
         {
          "out": "black"
@@ -27026,11 +27699,8 @@
       {
        "speaker": "",
        "text": "扉の向こうには、\n静かな空間が広がっていた。",
-       "bg": "story_garnet_office",
+       "bg": "story_commander_office",
        "pre": [
-        {
-         "out": "black"
-        },
         {
          "in": "black"
         }
@@ -27618,12 +28288,7 @@
       {
        "speaker": "",
        "text": "昼下がり。",
-       "bg": "story_agency",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_garnet_courtyard_day"
       },
       {
        "speaker": "",
@@ -27988,7 +28653,7 @@
       {
        "speaker": "",
        "text": "午後。",
-       "bg": "story_garnet_office",
+       "bg": "story_commander_office_day",
        "pre": [
         {
          "out": "black"
@@ -28088,6 +28753,10 @@
       },
       {
        "speaker": "機関長",
+       "text": "そして、一昨日報告のあった\n原初のアルカナと指揮者との共鳴。"
+      },
+      {
+       "speaker": "機関長",
        "text": "それらがどのように関係しているか。"
       },
       {
@@ -28123,7 +28792,7 @@
       },
       {
        "speaker": "機関長",
-       "text": "我々といたしましては、\n当面、調査を二つの方面から進める予定です。",
+       "text": "我々といたしましては、\n当面、調査を三つの方面から進める予定です。",
        "stage": [
         ""
        ]
@@ -28134,7 +28803,7 @@
       },
       {
        "speaker": "機関長",
-       "text": "もう一つは、アノマリーについて。"
+       "text": "二つ目は、アノマリーについて。"
       },
       {
        "speaker": "機関長",
@@ -28142,7 +28811,63 @@
       },
       {
        "speaker": "機関長",
-       "text": "あなたがお持ちの端末についても、\n引き続きご協力を頂けると有り難く存じます。"
+       "text": "そして三つ目は、\n指揮者とアルカナの共鳴についてです。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "昨日の任務においても、\nその共鳴が確認されたと伺っております。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "ええ。",
+       "stage": [
+        "ho2"
+       ]
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "この世界では、\n原初のアルカナの力を振るう為に、\n指揮者との共鳴が必要となるようです。"
+      },
+      {
+       "speaker": "ジョアンナ",
+       "text": "その力が届く範囲も、\n確かめておく必要がありますね。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "はい。",
+       "stage": [
+        ""
+       ]
+      },
+      {
+       "speaker": "機関長",
+       "text": "また、指揮者としての経験を積み、\n力の扱いに習熟していくことで。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "共鳴の届く範囲を広げることが\nできるのかもしれません。"
+      },
+      {
+       "speaker": "機関長",
+       "text": "こちらも、安全に配慮しながら\n調べてまいりましょう。"
+      },
+      {
+       "speaker": "ユウ",
+       "text": "おおっ！",
+       "stage": [
+        "ユウ"
+       ]
+      },
+      {
+       "speaker": "ユウ",
+       "text": "ボクたちも、みんなと一緒に\n少しずつ練習していけるといいね！"
+      },
+      {
+       "speaker": "機関長",
+       "text": "あなたがお持ちの端末についても、\n引き続きご協力を頂けると有り難く存じます。",
+       "stage": [
+        ""
+       ]
       },
       {
        "speaker": "",
@@ -28421,7 +29146,7 @@
       {
        "speaker": "",
        "text": "やがて、話し合いを終えた三人が\n部屋を後にした。",
-       "bg": "story_garnet_office",
+       "bg": "story_commander_office_evening",
        "pre": [
         {
          "wait": 1.0
@@ -28508,12 +29233,7 @@
        "stage": [
         "ho12"
        ],
-       "bg": "story_garnet_office",
-       "pre": [
-        {
-         "out": "black"
-        }
-       ]
+       "bg": "story_commander_office_evening"
       },
       {
        "speaker": "リスト",
@@ -28825,7 +29545,7 @@
       {
        "speaker": "",
        "text": "最後に扉を引きながら、\n少しだけ部屋の中を振り返った。",
-       "bg": "story_garnet_corridor"
+       "bg": "story_garnet_corridor_evening"
       },
       {
        "speaker": "",
@@ -28861,7 +29581,7 @@
       {
        "speaker": "",
        "text": "食堂に近付くにつれて、\n話し声が大きくなってくる。",
-       "bg": "story_restaurant"
+       "bg": "story_garnet_dining_evening"
       },
       {
        "speaker": "",
@@ -28870,7 +29590,7 @@
       {
        "speaker": "",
        "text": "テーブルを囲む人々。",
-       "bg": "story_restaurant",
+       "bg": "story_garnet_dining_evening",
        "pre": [
         {
          "out": "black"
@@ -29361,7 +30081,7 @@
       {
        "speaker": "",
        "text": "――翌朝。",
-       "bg": "story_garnet_guestroom_evening",
+       "bg": "story_garnet_guestroom_morning",
        "pre": [
         {
          "wait": 2.0
@@ -29429,7 +30149,7 @@
       {
        "speaker": "",
        "text": "手にした鍵を差し込む。",
-       "bg": "story_garnet_corridor",
+       "bg": "story_commander_office_front_morning",
        "pre": [
         {
          "out": "black"
@@ -29442,7 +30162,7 @@
       {
        "speaker": "",
        "text": "新しい一日が、始まる。",
-       "bg": "story_garnet_office",
+       "bg": "story_commander_office_morning",
        "pre": [
         {
          "wait": 1.0
@@ -29513,7 +30233,8 @@
        "speaker": "",
        "text": "彼らと共に歩む、\n一人の指揮者の物語である。"
       }
-     ]
+     ],
+     "op_video_id": "R98-fqxD_4c"
     }
    ]
   },
