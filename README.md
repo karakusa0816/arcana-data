@@ -9,6 +9,8 @@ manifest.json   ← 配信マニフェスト（スクリプトで再生成する
 data/
     story.json  ← 配信するデータJSON（同梱から変わるファイルだけを置く）
     news.json   ← お知らせ（ゲーム内「おしらせ」）のデータ
+packs/          ← 素材パック（第109便。方式：arcana-asset-pack-design-2026-12-22.md）
+    story_bg/   ← ストーリー背景パック（bg_story_*.webp、97点・約25.5MB）
 ```
 
 ## 現在の状態
@@ -30,8 +32,23 @@ data/
    ```
    python3 ~/workspace/arcana/tools/build_update_manifest.py --bump
    ```
-3. このフォルダの中身（`manifest.json` と `data/`）を、GitHub Desktop で
+3. このフォルダの中身（`manifest.json` と `data/` と `packs/`）を、GitHub Desktop で
    `arcana-data` リポジトリにコピーしてコミット＆Push する。
+
+## 素材パックの配信手順（第109便）
+
+- パックの実ファイルは生成ツールで作る（story_bg の場合）：
+  ```
+  # godot-project/ で実行。update-data/packs/story_bg/ へ書き出される
+  Godot --headless --path . -s res://tools/build_pack_story_bg.gd
+  ```
+- その後 `build_update_manifest.py` を再生成する（`--bump` は不要。
+  パック版数はファイル集合が変わったパックだけ自動で +1 される。
+  データ版数はパックだけの更新では上げない）。
+- Push は従来手順に `packs/` フォルダが増えるだけ。ゲーム側はタイトル画面で
+  ハッシュ差分のあるファイルだけを取得し、`user://packs/` に保存する。
+  未取得の間は既定背景へフォールバックするので、Push の順序
+  （本体→データ／データ→本体）はどちらでも事故にならない。
 4. 公開 URL の manifest.json が新しい版数になっているかブラウザで確認する
    （GitHub Pages の反映には数分かかることがある）。
 5. ゲームを起動して、タイトル画面で更新が適用されるか実機で確認する。

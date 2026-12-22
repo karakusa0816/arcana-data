@@ -11,5 +11,498 @@
       "sha256": "927ed35830dace69977340009bc0833149e7b0e2633c6b9c0015cf3cbf45e1ad",
       "size": 756334
     }
+  ],
+  "packs": [
+    {
+      "id": "story_bg",
+      "version": 1,
+      "files": [
+        {
+          "name": "bg_story_agency_hq.webp",
+          "sha256": "ad34b5adb5561aadf7669faeb0a64f232a4d120aaf2ad461aeff7374155b6b7b",
+          "size": 293762
+        },
+        {
+          "name": "bg_story_bakery_morning.webp",
+          "sha256": "437533dadcd829da688ebb6caa4422f515f58c65a727e57c4de4485565ea6ccd",
+          "size": 333048
+        },
+        {
+          "name": "bg_story_cafe.webp",
+          "sha256": "c59daf422acef35821f46568a12d518566b1b059f4a2d64c8e36b545383342aa",
+          "size": 281308
+        },
+        {
+          "name": "bg_story_clocktower_fog.webp",
+          "sha256": "38da20d19e9f6ae119dc706176664cbf57fc898b9984558ee671a01aace785ac",
+          "size": 384474
+        },
+        {
+          "name": "bg_story_commander_office.webp",
+          "sha256": "1572859b6c42ee70fa3d54ceaac086711e58c1b0d0e813206950efa9f0cee451",
+          "size": 196258
+        },
+        {
+          "name": "bg_story_commander_office_day.webp",
+          "sha256": "0ed03e04d434772b2c66cec89ffc16e46a4ba2b316329df19bd945f047c0144b",
+          "size": 234518
+        },
+        {
+          "name": "bg_story_commander_office_evening.webp",
+          "sha256": "5f72c2dfb73f970fc4d1d5f14a99087c8354b5cb9e901f4f66ec9982b882dc14",
+          "size": 181740
+        },
+        {
+          "name": "bg_story_commander_office_front.webp",
+          "sha256": "091c7d351d0696c90eae3466396a5c537a048fc3f7b7026619c062b580e85c7c",
+          "size": 214928
+        },
+        {
+          "name": "bg_story_commander_office_front_morning.webp",
+          "sha256": "98d5110ebc051a1a1d845f1962dce1e1484b76f8d58748919976c6558410baeb",
+          "size": 260094
+        },
+        {
+          "name": "bg_story_commander_office_morning.webp",
+          "sha256": "527a18f9c55d02ecb87fd4f4c95b45feaae1fa45c163598599406e8049366755",
+          "size": 225702
+        },
+        {
+          "name": "bg_story_corridor_dawn.webp",
+          "sha256": "0a3d69de1f65714a3e47c4c916797fa127a2118eade5cd81a25c8467a074e35b",
+          "size": 234550
+        },
+        {
+          "name": "bg_story_corridor_day.webp",
+          "sha256": "d53a409c9e4828d8127cbdf787e682a69b5fcfd92ddb8f3ed60d38717ddf1965",
+          "size": 468542
+        },
+        {
+          "name": "bg_story_corridor_night.webp",
+          "sha256": "dc8779ddf91bd8cc792112795dda059ff042574a601df37c92eeaef926795cde",
+          "size": 241360
+        },
+        {
+          "name": "bg_story_downtown_day.webp",
+          "sha256": "d6af32fe0444357b098befe0ccb36f88c02768ba49435555172e82d6cc8cc6e2",
+          "size": 238538
+        },
+        {
+          "name": "bg_story_downtown_evening.webp",
+          "sha256": "9065000daf71aebffae3a9838791652e6501c0aa74b62f7bfc095a1d4367c74d",
+          "size": 242658
+        },
+        {
+          "name": "bg_story_downtown_house.webp",
+          "sha256": "702b70182561a752eb221027e26b811963b4edf5d04b832063dfc9cdedfcca64",
+          "size": 175510
+        },
+        {
+          "name": "bg_story_downtown_outskirts.webp",
+          "sha256": "7150c52a61319a9947d87a8329ef85f942369335976db76dbda0849775085ca3",
+          "size": 247804
+        },
+        {
+          "name": "bg_story_downtown_square_day.webp",
+          "sha256": "42711d39eaaf7f3340f74a2f03ec0e432183152374bc3498d1d14f110eb5738e",
+          "size": 278934
+        },
+        {
+          "name": "bg_story_downtown_square_evening.webp",
+          "sha256": "4f84574099f83b500f9d74d54cc4ac4fcd0c5a1a5d236bf8957b88caa5443e19",
+          "size": 247212
+        },
+        {
+          "name": "bg_story_event_venue.webp",
+          "sha256": "6ce3b10e616c5af160506dae68a3232383daae195b3843221e63db7c9d414f12",
+          "size": 434208
+        },
+        {
+          "name": "bg_story_event_venue_anomaly.webp",
+          "sha256": "2c2d13f07894931ae502442eb1ef245329b538c20bd0cf162ac4108f6a6e2b07",
+          "size": 385122
+        },
+        {
+          "name": "bg_story_event_venue_damaged.webp",
+          "sha256": "5e155f3fa8121c484fe805325003525c0b8002c22363b4208c83158660e418d2",
+          "size": 387438
+        },
+        {
+          "name": "bg_story_garnet_corridor.webp",
+          "sha256": "c1996c065e0209e8d47d46a7371c9a43dcced040c2bf1e548cf2f9b686d37205",
+          "size": 303286
+        },
+        {
+          "name": "bg_story_garnet_corridor_evening.webp",
+          "sha256": "f797d49ac1064af1b17eb945879da05d5dfbe853f8eea43a550b316a56614ba9",
+          "size": 173354
+        },
+        {
+          "name": "bg_story_garnet_courtyard_day.webp",
+          "sha256": "f14f35da8d06368ea7f513b4251ac071a2aa668c11c24fb09fbbb997fbeab1fc",
+          "size": 334938
+        },
+        {
+          "name": "bg_story_garnet_courtyard_morning.webp",
+          "sha256": "05c82cf764174eb6b7dee4ab172993bd6034676b85085308677428257c0073f8",
+          "size": 288380
+        },
+        {
+          "name": "bg_story_garnet_dining_evening.webp",
+          "sha256": "49fc321299e8b438e44e3fd645de645e87f106c3754c6ba86dd7b66121384848",
+          "size": 193028
+        },
+        {
+          "name": "bg_story_garnet_dining_hall.webp",
+          "sha256": "f13970cb13d0f837bf3b0ba67d23581806964bd5f688e0b3da3711cf68d22d5d",
+          "size": 203458
+        },
+        {
+          "name": "bg_story_garnet_dining_morning.webp",
+          "sha256": "6c41271bb0c8ff5e6099e557851e8b96cf17a95734d3124ed1944fe7abc1a76b",
+          "size": 204728
+        },
+        {
+          "name": "bg_story_garnet_entrance.webp",
+          "sha256": "8055e7783acb017a903eaef2e05ca185c4dd61b5b5dd648a07b76a92b5f0c7eb",
+          "size": 422414
+        },
+        {
+          "name": "bg_story_garnet_entrance_exterior.webp",
+          "sha256": "513538820b27b4ddb4a4f942ffb192ad6bec3d87d491ee36bc37f842205066cd",
+          "size": 225860
+        },
+        {
+          "name": "bg_story_garnet_entrance_front.webp",
+          "sha256": "fb71755dfed43be9f688a312cd5098f08c2225586c6a3c118b02cf68ecc18c1b",
+          "size": 224098
+        },
+        {
+          "name": "bg_story_garnet_great_hall.webp",
+          "sha256": "e99dcb6eb45fa6104cd9eb434af3bc253382d0efc50f53f96624c30e5e6e1da2",
+          "size": 208852
+        },
+        {
+          "name": "bg_story_garnet_guestroom_day.webp",
+          "sha256": "17984b1523d7bf278e56b80b0f865579b7a18dbd2ac01de3cf1da75f13eda6d7",
+          "size": 151386
+        },
+        {
+          "name": "bg_story_garnet_guestroom_evening.webp",
+          "sha256": "ed4c770a99eb942d07391577adc189701c48cd8ec59530e1606c8f660474a297",
+          "size": 213634
+        },
+        {
+          "name": "bg_story_garnet_guestroom_morning.webp",
+          "sha256": "7321f17e0a758966e15be4099f8e4fc4a10fdce80a4bd03572b82f663b5b4bd1",
+          "size": 125278
+        },
+        {
+          "name": "bg_story_garnet_guestroom_night.webp",
+          "sha256": "0892414baeb52c0000919525d6791d7392ea11660d58fc839d4405d5c67b5c90",
+          "size": 198342
+        },
+        {
+          "name": "bg_story_garnet_office.webp",
+          "sha256": "095d2255be2c266abc0a9b354a4b8cc788a10faae2b2d31790154d4cc3374a7f",
+          "size": 307358
+        },
+        {
+          "name": "bg_story_garnet_office_evening.webp",
+          "sha256": "13de594e84f417a301037b602b6cfa466dcaeec4bc78df0518ebc258d3a79fc0",
+          "size": 177956
+        },
+        {
+          "name": "bg_story_garnet_training_room.webp",
+          "sha256": "6447cdb7aa4a123182e14169f47f00512c0a54a7e8d2dcfe7bf749c95cb54862",
+          "size": 147238
+        },
+        {
+          "name": "bg_story_jack_room_day.webp",
+          "sha256": "6404888318a0091630dcbdb8fad0e9ae076cde3cde6696b686666ec901c9fa80",
+          "size": 291340
+        },
+        {
+          "name": "bg_story_jack_room_evening.webp",
+          "sha256": "c1ed71ae4f24cdbeb837669e73e5ec1a7e7db1a25a8dfc0050b864ea2e927c08",
+          "size": 207332
+        },
+        {
+          "name": "bg_story_jack_room_night.webp",
+          "sha256": "393c64fa56d9d0d1050be01ad8e55060f49ee51932ed45a1f786090d673d791b",
+          "size": 203086
+        },
+        {
+          "name": "bg_story_london_boulevard_day.webp",
+          "sha256": "8408deefbc0267f0bd0a73cd64c84bf1e7a9fda417b49bed05e5d5025db0a729",
+          "size": 269914
+        },
+        {
+          "name": "bg_story_london_damaged_entrance.webp",
+          "sha256": "86142f41b57015d4329a09ccc0d2fa3aebe337808b0a1fed4d5aa1b255415ab9",
+          "size": 262728
+        },
+        {
+          "name": "bg_story_london_damaged_shop.webp",
+          "sha256": "8be28fa3763ba06cac4ee3f64c211cbd911a6e1f960d459f33a4a23a16b213d1",
+          "size": 222338
+        },
+        {
+          "name": "bg_story_london_damaged_shopfront.webp",
+          "sha256": "4a8c02357b58667b36ae237a600fcdc94a7caa8765ecda040cb8edf0199e26f8",
+          "size": 223686
+        },
+        {
+          "name": "bg_story_london_damaged_street.webp",
+          "sha256": "4a32a825c2f087b39fda3c43a2837588fa83e0576fa2f449c3c34027f9cacb09",
+          "size": 240662
+        },
+        {
+          "name": "bg_story_london_station.webp",
+          "sha256": "ae2a78ca6a1ad33d6f99ff4ed2f4ed8100c26297a83df5fbd8cb1f92d8756799",
+          "size": 280570
+        },
+        {
+          "name": "bg_story_london_street_fog.webp",
+          "sha256": "040908bf0ca750e80309345f171df2adb343a17730be5e972f63f57daa2af424",
+          "size": 342412
+        },
+        {
+          "name": "bg_story_london_street_morning.webp",
+          "sha256": "4df991c87a1a8e69cbdf590f688adc37b0ada3cc3c9a61fd843c9e0db762c516",
+          "size": 477270
+        },
+        {
+          "name": "bg_story_london_street_predawn.webp",
+          "sha256": "9a99a546fd274819ea1fa99808e4eea8652f0fac60dcd8badae402ebdd58a050",
+          "size": 247048
+        },
+        {
+          "name": "bg_story_london_window_evening.webp",
+          "sha256": "a44e8a64cac2a3fd02b7c22c31af3d3f86bf522f2c06f4f90bff76b6b91a0aa4",
+          "size": 359528
+        },
+        {
+          "name": "bg_story_london_window_morning.webp",
+          "sha256": "388f3c69842fef98054d0190277edf694647e067a4ed4c6f88512ac6bd0ce6ad",
+          "size": 188834
+        },
+        {
+          "name": "bg_story_meeting_hall.webp",
+          "sha256": "1704cee18c1d063b03f53de83601fb8bf9b7a9c207430abf9b21521dfd9336c5",
+          "size": 175444
+        },
+        {
+          "name": "bg_story_meeting_hall_after.webp",
+          "sha256": "cd9daa6e40fa0d181d67be14eadd28a05b5ccf94cc2a2fd8d0eb943237ec0a1a",
+          "size": 158830
+        },
+        {
+          "name": "bg_story_nona_office.webp",
+          "sha256": "a9a9b71f7da3179343133079085c4c674f1f00a3df582672060613cc1a0d5dc2",
+          "size": 318456
+        },
+        {
+          "name": "bg_story_nona_office_night.webp",
+          "sha256": "add9d5c4452a4fc9611bdad1856f5202731c2bf5e5bcd6c9ec0f9d1641dcf075",
+          "size": 249004
+        },
+        {
+          "name": "bg_story_park_bench.webp",
+          "sha256": "d2dde566ea6df239f0bd11742a2c8441bd64c237295dd4ecac0298bc13025433",
+          "size": 442670
+        },
+        {
+          "name": "bg_story_park_morning.webp",
+          "sha256": "059105c6cdf27fdde53e454f7deb04464f5f885ccfecaad21fc82276046234b2",
+          "size": 318188
+        },
+        {
+          "name": "bg_story_park_path.webp",
+          "sha256": "13b7c9daf3051e7a9c62c0b7fe3e54f88c1ec86d10802d68175df2fdb5aa3407",
+          "size": 484278
+        },
+        {
+          "name": "bg_story_porttown_bakery.webp",
+          "sha256": "f5c5a67bbf1753559e004caab4b3779b8e5e41d493c4790779f13af17c38a7be",
+          "size": 235820
+        },
+        {
+          "name": "bg_story_porttown_lighthouse.webp",
+          "sha256": "f2f27e0c92c17e78bd5ae862e502387921dcd0823edad0fa8e07886bb52f12b3",
+          "size": 130154
+        },
+        {
+          "name": "bg_story_porttown_main_street.webp",
+          "sha256": "1163c953a6c102c80fe3ef00bc4224d635d50c6e8f23983ddbc41c4aa734bb96",
+          "size": 261998
+        },
+        {
+          "name": "bg_story_porttown_main_street_evening.webp",
+          "sha256": "67617d0d526df68fffa950b7e6ed883b38557a3df1b60fb13fd1c1c4069137e9",
+          "size": 226202
+        },
+        {
+          "name": "bg_story_porttown_pier.webp",
+          "sha256": "cec31576cdff3b92ba1fb4ae952184ae01984b60f7d58aedca274b37acfb6a4c",
+          "size": 233846
+        },
+        {
+          "name": "bg_story_porttown_station.webp",
+          "sha256": "2e06b2b3c81ffc236b05f991c23bc64ce84a4b271d70a020d877290e60b68053",
+          "size": 265018
+        },
+        {
+          "name": "bg_story_porttown_station_evening.webp",
+          "sha256": "d3fb1b96868c1c612bf25c3a89771785a9ec2d83bec1f06a0f1a6517347efcae",
+          "size": 250704
+        },
+        {
+          "name": "bg_story_porttown_survey_ship.webp",
+          "sha256": "3e6b8d86546e89060048856e3809d2b653b2eea80b6b976ae37164b36e35c48c",
+          "size": 245652
+        },
+        {
+          "name": "bg_story_porttown_warehouses.webp",
+          "sha256": "c687365a8253952ce218a7909600c1427589da9fe8d5d78fb1ef38dc6831180e",
+          "size": 244216
+        },
+        {
+          "name": "bg_story_restaurant.webp",
+          "sha256": "8384e2f4fd99f345bd6848d1c2b903f2c1fc66ee9bc435d8299fd83f3a4a64f5",
+          "size": 285130
+        },
+        {
+          "name": "bg_story_room_morning.webp",
+          "sha256": "ee711a96845a3a1d39057edc6cdd2524918470a80184fa8baae8a56d8656528d",
+          "size": 195982
+        },
+        {
+          "name": "bg_story_sea_fog.webp",
+          "sha256": "462c912d1c9b3025dd08ba8d1990475c41a05fbaa1089265a4906d4f839e317e",
+          "size": 16694
+        },
+        {
+          "name": "bg_story_sea_fog_boundary.webp",
+          "sha256": "28f5da754f49f49ee465185420450f40e16458b8b258438e3c53237929acb2d4",
+          "size": 96960
+        },
+        {
+          "name": "bg_story_sewing_shop.webp",
+          "sha256": "2f80ebc87b965dffa6bf6e337a1bfd38a1574b4aad631b7fabd670af676e6414",
+          "size": 399922
+        },
+        {
+          "name": "bg_story_shopping_street_day.webp",
+          "sha256": "0b3974af0c41a234613d5d0bbd2385e7f7d6cfab0cb07305e63af738546c5382",
+          "size": 419876
+        },
+        {
+          "name": "bg_story_shopping_street_evening.webp",
+          "sha256": "cded48f9932ef7abd62b071348bd11a7c6b93700eb55063779425a51166262ed",
+          "size": 315520
+        },
+        {
+          "name": "bg_story_sky_clouds.webp",
+          "sha256": "72f2b66e7e4ccf82f10b6d6bd822e65d0926c5ff60e2bc6b20fee787f4f1bd6d",
+          "size": 89102
+        },
+        {
+          "name": "bg_story_square_evening.webp",
+          "sha256": "e562e1a3765b60ee3d182f3c2cb4b1d5b0f4427f6ed93600f74dfacf9bc86234",
+          "size": 426986
+        },
+        {
+          "name": "bg_story_square_fashionshow.webp",
+          "sha256": "d44bf4cb7eebd5be93b969207961ad936777c10d5a417a547a118375eab11f88",
+          "size": 437086
+        },
+        {
+          "name": "bg_story_street_anomaly.webp",
+          "sha256": "8fa44030ce5cd24d8d7a718b50c58a9fcfeb235a1228b7d07945a5cc57757c17",
+          "size": 356560
+        },
+        {
+          "name": "bg_story_suburb_hill_dawn.webp",
+          "sha256": "dafddbe29a7d86414e80193998894ef0b661deedf8780862e0318dabdb8be1bf",
+          "size": 340420
+        },
+        {
+          "name": "bg_story_suburb_hill_morning.webp",
+          "sha256": "801a9a091a3fc52cfc66dbd43f732f934eb9935641ff0ddb42656dd1e1440510",
+          "size": 471162
+        },
+        {
+          "name": "bg_story_suburb_path_dawn.webp",
+          "sha256": "017949f9eeeda07f79fe7ba183f3346559fd8d40837eae93b941dd34afed70bb",
+          "size": 477584
+        },
+        {
+          "name": "bg_story_suburb_path_morning.webp",
+          "sha256": "8154418ebe182d326e0c8d93723e9c0e7471fb803b9fedd07be38985ec9f221e",
+          "size": 566356
+        },
+        {
+          "name": "bg_story_suburb_sunrise.webp",
+          "sha256": "9bc74dea3f7806079c25f550812dc8acbe10a5d467e9b420235a18b067c09016",
+          "size": 134196
+        },
+        {
+          "name": "bg_story_survey_ship_deck.webp",
+          "sha256": "3ece2a189e06f374d67c1f65d0e851a357a96b5af352125481326545bcdfe0e1",
+          "size": 189996
+        },
+        {
+          "name": "bg_story_tailor_shop.webp",
+          "sha256": "32f5b3834cbb6ec04c79e385ca5ca75a72e2283278baa20362e028af0663a768",
+          "size": 269206
+        },
+        {
+          "name": "bg_story_thames_fog.webp",
+          "sha256": "541cced148ea0db6226fcf81644910377345304a02febbb8bdfc4a6a8b55f239",
+          "size": 152188
+        },
+        {
+          "name": "bg_story_train_interior.webp",
+          "sha256": "1bd7e08c7f1a45c99d9ed8d37458ca2013652d0147f03f6d9fc955b192977845",
+          "size": 187832
+        },
+        {
+          "name": "bg_story_train_interior_evening.webp",
+          "sha256": "278bedb26d63458f3950568a9485e32f53a8832445812bbdade9d87fc282b445",
+          "size": 193140
+        },
+        {
+          "name": "bg_story_train_window_countryside.webp",
+          "sha256": "63d012518e224d72beab040b02d7e25b047191fcacfd85346f0441eab8e95437",
+          "size": 150354
+        },
+        {
+          "name": "bg_story_train_window_sunset.webp",
+          "sha256": "c1a3fdb7e82479b1a4b31bbf02760d3938997f42a6ae59072919db340fd68d82",
+          "size": 149686
+        },
+        {
+          "name": "bg_story_warehouse_district.webp",
+          "sha256": "420f75a21957065b37fafcc107fcaf0ee8ce3f0fddd5141150bf571fe717c85c",
+          "size": 167056
+        },
+        {
+          "name": "bg_story_warehouse_interior.webp",
+          "sha256": "15a0064c8d80468d335cb40ba2eda080581057adc2199d22856abec2f9d9d3b4",
+          "size": 187626
+        },
+        {
+          "name": "bg_story_warehouse_shadow.webp",
+          "sha256": "e40bf1a44136b74973d89b339cdd0c6a0401797287c59dfb42877c2d961ffc4b",
+          "size": 155288
+        },
+        {
+          "name": "bg_story_weaving_workshop.webp",
+          "sha256": "4bc045284212615597dc0e76513555de825e25b07e206784273d1e6e51f705f2",
+          "size": 316626
+        }
+      ]
+    }
   ]
 }
